@@ -1,67 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.antoinegueugneau.com/</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/" />
   </url>
   <url>
-    <loc>https://www.antoinegueugneau.com/visual-preparation.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <loc>https://www.antoinegueugneau.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-01.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-01.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-01.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-01.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-01.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-01.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-01.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-02.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-02.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-02.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-02.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-02.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-02.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-02.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-03.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-03.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-03.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-03.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-03.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-03.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-03.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-03.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-04.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-04.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-04.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-04.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-04.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-04.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-04.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-04.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-05.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-05.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-05.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-05.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-05.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-05.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-05.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-05.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-06.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-06.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-06.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-06.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-07.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-07.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-07.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-07.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-07.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-07.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-07.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/visual-preparation-08.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-08.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-08.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-08.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-08.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-08.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-08.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-08.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/visual-preparation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/work-all-those-things-we-never-said.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-all-those-things-we-never-said.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-all-those-things-we-never-said.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-all-those-things-we-never-said.html" />
   </url>
   <url>
-    <loc>https://www.antoinegueugneau.com/work-soeurs.html</loc>
-    <lastmod>2026-06-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.antoinegueugneau.com/work-deutsch-les-landes.html</loc>
-    <lastmod>2026-06-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.antoinegueugneau.com/work-deter.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <loc>https://www.antoinegueugneau.com/en/work-all-those-things-we-never-said.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-all-those-things-we-never-said.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-all-those-things-we-never-said.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-all-those-things-we-never-said.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/work-clem.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-clem.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-clem.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-clem.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/work-clem.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-clem.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-clem.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-clem.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/work-deter.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-deter.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-deter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-deter.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/work-deter.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-deter.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-deter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-deter.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/work-deutsch-les-landes.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-deutsch-les-landes.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-deutsch-les-landes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-deutsch-les-landes.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/work-deutsch-les-landes.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-deutsch-les-landes.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-deutsch-les-landes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-deutsch-les-landes.html" />
   </url>
   <url>
     <loc>https://www.antoinegueugneau.com/work-houme.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-houme.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-houme.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-houme.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/work-houme.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-houme.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-houme.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-houme.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/work-soeurs.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-soeurs.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-soeurs.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-soeurs.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/work-soeurs.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/work-soeurs.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/work-soeurs.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/work-soeurs.html" />
   </url>
 </urlset>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Invisible AI as a production solution — Antoine Gueugneau</title>
+  <meta name="description" content="AI-assisted visual preparation study using a discreet secondary element to reduce production logistics." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="canonical" href="https://www.antoinegueugneau.com/en/visual-preparation-06.html" />
+  <link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
+  <link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-06.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-06.html" />
+  <meta property="og:title" content="Invisible AI as a production solution — Antoine Gueugneau" />
+  <meta property="og:description" content="AI-assisted visual preparation study using a discreet secondary element to reduce production logistics." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.antoinegueugneau.com/en/visual-preparation-06.html" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <script src="/language.js" defer></script>
+</head>
+<body class="case-page case-standard">
+  <header class="site-nav">
+    <a class="brand" href="/en/">Antoine Gueugneau</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="/en/#work">Work</a>
+      <a href="/en/#showreel">Showreel</a>
+      <a href="visual-preparation.html">Visual Preparation</a>
+      <a href="/en/#about">About</a>
+      <a href="/en/#contact">Contact</a>
+    </nav>
+    <nav class="language-switch" aria-label="Language">
+      <a href="/visual-preparation-06.html" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+      <a href="/en/visual-preparation-06.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <a class="back" href="visual-preparation.html">Back to Visual Preparation</a>
+      <h1>Invisible AI as a production solution</h1>
+      <div class="case-subtitle">Long-lens secondary element</div>
+    </section>
+
+    <section class="case-image">
+      <div class="media">
+        <video poster="/assets/visual_preparation/case06-invisible-ai-production-solution/06-invisible-ai-production-solution-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Invisible AI production solution reference">
+          <source src="/assets/visual_preparation/case06-invisible-ai-production-solution/06-invisible-ai-production-solution.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <button class="button case-play-button" type="button" data-case-video="/assets/visual_preparation/case06-invisible-ai-production-solution/06-invisible-ai-production-solution.mp4">PLAY</button>
+    </section>
+
+    <section class="case-statement">
+      <h2>AI used invisibly to reduce logistics while preserving the viewer's focus.</h2>
+    </section>
+
+    <section class="case-brief" aria-label="Case 06 production value">
+      <article>
+        <div class="stage-label">Challenge</div>
+        <p>Could a secondary background element be created without increasing production logistics?</p>
+      </article>
+      <article>
+        <div class="stage-label">AI visual preparation</div>
+        <p>The AI element is kept distant, soft and secondary, integrated through long-lens focus hierarchy.</p>
+      </article>
+      <article>
+        <div class="stage-label">Production gain</div>
+        <p>Reduced logistics. Preserved realism. No distraction from the actor or scene.</p>
+      </article>
+    </section>
+
+    <section class="case-process" aria-labelledby="case06-process-title">
+      <div class="case-process-heading">
+        <h2 id="case06-process-title" class="stage-label">AI visual preparation process</h2>
+      </div>
+      <div class="case-process-grid">
+        <article>
+          <div class="media"><img src="/assets/visual_preparation/case06-invisible-ai-production-solution/06-animal-design-approved-muddy-dog-2-1.jpg" alt="Director-approved muddy dog design reference" /></div>
+          <div class="stage-label">Animal design</div>
+          <h3>Believable secondary presence</h3>
+          <p>Dirty, exhausted and non-stylized, designed to stay inside the scene.</p>
+        </article>
+        <article>
+          <div class="media"><img src="/assets/visual_preparation/case06-invisible-ai-production-solution/06-animal-design-validation-strip.jpg" alt="Animal design validation strip" /></div>
+          <div class="stage-label">Validation</div>
+          <h3>Director-approved restraint</h3>
+          <p>The animal remains a soft-focus production element, not a visual demonstration.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-final-gain">
+      <div class="stage-label">Final production gain</div>
+      <h2>Keep attention on the performance, not the fix.</h2>
+      <p>The intervention protects the shot's intention while reducing the need for additional animal logistics.</p>
+    </section>
+
+  </main>
+  <div class="video-modal" id="caseVideoModal" aria-hidden="true" aria-modal="true" role="dialog" aria-label="Case video">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" data-close-case-video aria-label="Close video">Close</button>
+      <div class="modal-frame" id="caseVideoFrame"></div>
+    </div>
+  </div>
+  <script>
+    const caseModal = document.getElementById('caseVideoModal');
+    const caseFrame = document.getElementById('caseVideoFrame');
+    let caseLastFocus = null;
+    function openCaseVideo(url) {
+      caseLastFocus = document.activeElement;
+      caseFrame.innerHTML = '<video src="' + url + '" controls autoplay playsinline></video>';
+      caseModal.classList.add('open');
+      caseModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+      document.querySelector('[data-close-case-video]').focus();
+    }
+    function closeCaseVideo() {
+      caseModal.classList.remove('open');
+      caseModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      caseFrame.innerHTML = '';
+      if (caseLastFocus) caseLastFocus.focus();
+    }
+    document.querySelectorAll('[data-case-video]').forEach(el => {
+      el.addEventListener('click', () => openCaseVideo(el.getAttribute('data-case-video')));
+    });
+    document.querySelectorAll('[data-close-case-video]').forEach(el => el.addEventListener('click', closeCaseVideo));
+    caseModal.addEventListener('click', (event) => {
+      if (event.target === caseModal) closeCaseVideo();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && caseModal.classList.contains('open')) closeCaseVideo();
+    });
+  </script>
+</body>
+</html>
