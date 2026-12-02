@@ -56,8 +56,9 @@ Hero:
 - The hero image should remain clean, quiet and image-led.
 
 Under-hero:
-- Left: “A cinematographer’s eye, extended into preparation.”
-- Right: “Selected cinematography work across series and feature films.”
+- French: “Directeur de la photographie” on the left and “Films et séries” on the right.
+- English left: “A cinematographer’s eye, extended into preparation.”
+- English right: “Selected cinematography work across series and feature films.”
 
 Selected Work order:
 1. All Those Things We Never Said
