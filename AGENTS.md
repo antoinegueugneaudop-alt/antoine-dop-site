@@ -9,14 +9,20 @@ Work autonomously and keep moving. The goal is to make the site shippable quickl
 - Do not stop after one tiny fix if there are obvious next improvements in the same scope.
 - Group safe visual/code polish into small but meaningful batches.
 - Commit completed work and leave the worktree clean.
-- Open PRs only when the platform requires it or when the change is substantial.
+- Open a pull request for the bilingual changes on `bilingual-fr-en` and prepare a Vercel Preview deployment for review.
+- Never merge into `main` or publish to the official website without explicit user approval.
+- Before requesting review, test every page and its links in both languages, the language switch and preference persistence, and desktop, tablet and mobile layouts.
 - If a PR is opened, continue with the next safe task unless blocked by a required user approval.
 - Ask the user only for high-impact creative choices: changing image selections, changing project order, replacing copy, or changing the Visual Preparation hierarchy.
 - For safe implementation work, proceed without asking: removing dead CSS, responsive fixes, spacing/rhythm polish, broken links, modal/player fixes, accessibility labels, HTML cleanup, and performance improvements.
 
 ## Absolute rules
 
-- Site language: English only.
+- The full site is bilingual. French is the default at the existing URLs. The corresponding English pages live under `/en/` and retain the validated English copy.
+- Update both versions of every public page, including navigation, accessibility labels and SEO metadata. Use professional French terminology for cinematography, production and VFX.
+- Keep the discreet FR / EN selector in the top-right header on every page. Link to the corresponding page and remember the visitor’s explicit choice. Keep individual locale URLs directly accessible.
+- Maintain self-referencing canonicals, reciprocal French/English and x-default hreflang links, and both sets of URLs in the sitemap.
+- Preserve the white background, typography, editorial layout, photographs, videos and project order. Keep the site responsive on desktop, tablet and mobile.
 - Use only real stills / photograms already supplied in the repository.
 - Do not invent images.
 - Do not generate AI replacements for Work pages.
