@@ -204,4 +204,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-09.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-09.html" />
   </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/visual-preparation-10.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-10.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-10.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-10.html" />
+  </url>
+  <url>
+    <loc>https://www.antoinegueugneau.com/en/visual-preparation-10.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.antoinegueugneau.com/visual-preparation-10.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.antoinegueugneau.com/en/visual-preparation-10.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.antoinegueugneau.com/visual-preparation-10.html" />
+  </url>
 </urlset>
