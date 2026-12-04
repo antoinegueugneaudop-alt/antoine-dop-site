@@ -1627,22 +1627,29 @@ a:focus-visible, button:focus-visible { outline: 1px solid #111; outline-offset:
   text-underline-offset: .2em;
 }
 
-.paragliding-step + .paragliding-step {
-  margin-top: clamp(32px, 5vw, 72px);
-}
-
-.paragliding-step p {
-  margin: 0 0 16px;
-}
-
-.paragliding-step .paragliding-reference {
-  max-width: 396px;
-}
-
+.paragliding-grid,
 .paragliding-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.paragliding-grid .media {
+  aspect-ratio: 16 / 9;
+}
+
+.paragliding-grid .paragliding-reference img {
+  object-fit: contain;
+}
+
+.paragliding-grid .paragliding-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 720px) {
+  .paragliding-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 540px) {
