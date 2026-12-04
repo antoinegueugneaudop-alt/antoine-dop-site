@@ -1626,3 +1626,27 @@ a:focus-visible, button:focus-visible { outline: 1px solid #111; outline-offset:
   text-decoration: underline;
   text-underline-offset: .2em;
 }
+
+.paragliding-step + .paragliding-step {
+  margin-top: clamp(32px, 5vw, 72px);
+}
+
+.paragliding-step p {
+  margin: 0 0 16px;
+}
+
+.paragliding-step .paragliding-reference {
+  max-width: 396px;
+}
+
+.paragliding-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 540px) {
+  .paragliding-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
