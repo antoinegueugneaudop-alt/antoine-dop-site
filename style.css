@@ -1586,32 +1586,32 @@ a:focus-visible, button:focus-visible { outline: 1px solid #111; outline-offset:
   }
 }
 
-.waterfall-case {
+.previs-case {
   padding-bottom: clamp(48px, 7vw, 104px);
 }
 
-.waterfall-case .case-image img {
+.previs-case .case-image img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.waterfall-case .waterfall-notes {
+.previs-case .previs-notes {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   padding-block: clamp(28px, 4vw, 60px);
 }
 
 @media (max-width: 720px) {
-  .waterfall-case .waterfall-notes {
+  .previs-case .previs-notes {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
-.waterfall-video {
+.previs-video {
   margin-bottom: clamp(24px, 4vw, 56px);
 }
 
-.waterfall-video iframe {
+.previs-video iframe {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -1619,7 +1619,7 @@ a:focus-visible, button:focus-visible { outline: 1px solid #111; outline-offset:
   background: #111;
 }
 
-.waterfall-video a {
+.previs-video a {
   display: inline-block;
   margin-top: 8px;
   font-size: 13px;
